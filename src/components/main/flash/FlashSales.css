@@ -1,0 +1,208 @@
+:root {
+  --primary-red: #DB4444;
+  --text-dark: #2A2A2A;
+  --text-gray: #7D7D7D;
+  --bg-card: #F5F5F5;
+  --font-family: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+}
+
+.flash-sales {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 10px;
+}
+
+.flash-header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 30px;
+}
+
+.flash-header p { 
+    color: var(--primary-red);
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 5px 0;
+}
+
+.flash-header h2 { 
+    font-size: 36px;
+    font-weight: 600;
+    margin: 0;
+    line-height: 1;
+}
+
+.nav-arrows-slider {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px; 
+}
+
+.slick-prev.slick-arrow,
+.slick-next.slick-arrow {
+    display: none !important; 
+}
+
+.nav-arrows-slider .slick-prev,
+.nav-arrows-slider .slick-next {
+    display: flex !important; 
+    position: static; 
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--bg-card);
+    border: none;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.nav-arrows-slider .slick-prev:hover,
+.nav-arrows-slider .slick-next:hover {
+    background-color: #e0e0e0;
+}
+
+.nav-arrows-slider svg {
+    width: 20px;
+    height: 20px;
+    color: var(--text-dark);
+}
+
+.slick-disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.slick-slide > div {
+    padding: 0 15px; 
+}
+
+.product-card {
+    position: relative;
+    width: 100%; 
+    box-sizing: border-box;
+}
+
+.image-box { 
+    background-color: var(--bg-card);
+    height: 250px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    padding: 20px;
+}
+
+.icon-group {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    z-index: 5;
+}
+
+.icon-btn {
+    background: white;
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.discount-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: var(--primary-red);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+
+.add-to-cart-btn {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #000;
+    color: white;
+    border: none;
+    padding: 10px 0;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: center;
+    
+    transform: translateY(100%); 
+    opacity: 0; 
+    transition: transform 0.3s ease-out, opacity 0.3s ease-out; 
+}
+
+.add-to-cart-btn:hover {
+    background-color: #333;
+}
+
+.image-box:hover .add-to-cart-btn {
+    transform: translateY(0);
+    opacity: 1; 
+}
+
+.product-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin: 0 0 5px 0;
+}
+
+.current-price {
+    color: var(--primary-red);
+    font-weight: 600;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.old-price {
+    color: var(--text-gray);
+    text-decoration: line-through;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.flash-sales-footer {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.view-all-btn {
+    background-color: var(--primary-red);
+    color: white;
+    border: none;
+    padding: 12px 48px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.view-all-btn:hover {
+    background-color: #a83636;
+}

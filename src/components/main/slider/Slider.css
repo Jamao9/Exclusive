@@ -1,0 +1,171 @@
+.slider-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  padding: 30px 80px;
+  gap: 40px;
+  background: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+.categories {
+  width: 23%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-right: 1px solid #e0e0e0;
+  padding-right: 25px;
+}
+
+.categories p {
+  font-size: 15px;
+  font-weight: 500;
+  color: #222;
+  margin: 4px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.categories p:hover {
+  color: #db4444;
+}
+
+.categories span {
+  color: #666;
+  font-size: 16px;
+}
+
+.slider-container {
+  width: 77%;
+  position: relative;
+}
+
+.slider-item {
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;
+  color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 60px 80px;
+  height: 350px;
+  position: relative;
+}
+
+.slider-text {
+  max-width: 420px;
+  z-index: 2;
+  position: relative;
+}
+
+.slider-text .brand {
+  color: #00ff66;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.slider-text h2 {
+  font-size: 45px;
+  font-weight: 700;
+  margin: 18px 0 25px;
+  line-height: 1.2;
+}
+
+.shop-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.shop-btn:hover {
+  color: #db4444;
+  transform: translateX(4px);
+}
+
+.slider-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center right;
+  pointer-events: none;
+  user-select: none;
+}
+
+.slider-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at right, rgba(255, 255, 255, 0.05), transparent 70%);
+  z-index: 1;
+}
+
+.slick-dots {
+  bottom: 15px;
+}
+
+.slick-dots li button:before {
+  color: #fff;
+  font-size: 10px;
+  opacity: 0.4;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #db4444;
+  opacity: 1;
+}
+
+@media (max-width: 992px) {
+  .slider-main {
+    flex-direction: column;
+    padding: 20px 40px;
+  }
+
+  .categories {
+    width: 100%;
+    border: none;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .categories p {
+    width: 48%;
+  }
+
+  .slider-container {
+    width: 100%;
+  }
+
+  .slider-item {
+    padding: 40px 30px;
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+  }
+
+  .slider-text {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .slider-text h2 {
+    font-size: 28px;
+  }
+
+  .slider-img {
+    width: 280px;
+    height: auto;
+  }
+}

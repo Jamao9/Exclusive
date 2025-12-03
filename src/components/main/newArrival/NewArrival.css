@@ -1,0 +1,134 @@
+.boox {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-bottom: 90px;
+}
+.by {
+  width: 100%;
+  margin-left: 200px;
+  margin-top: 70px;
+}
+
+
+
+.section-title {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+  color: #e74c3c;
+  margin-bottom: 5px;
+}
+
+.leftt {
+  width: 570px;
+  height: 600px;
+  background: url('/src/assets/playstation5.png') no-repeat center black;
+  background-size: cover;
+  border-radius: 8px;
+  margin-left: 100px;
+}
+
+.leftt .text-stillari {
+  padding: 24px;
+  color: white;
+  font-family: sans-serif;
+  margin-top: 450px;
+}
+
+.leftt .text-stillari h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.leftt .text-stillari .btn2 {
+  display: inline-block;
+  color: #fff;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+
+.rightt .frame685 {
+  width: 570px;
+  height: 284px;
+  background: url('/src/assets/woman.png') no-repeat center black;
+  background-size: cover;
+  border-radius: 8px;
+}
+
+
+.frame685 {
+  padding: 24px;
+  color: white;
+  font-family: sans-serif;
+  margin-bottom: 32px;
+}
+
+.frame685 h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  margin-top: 130px;
+}
+
+.frame685 .btn2 {
+  display: inline-block;
+  color: #fff;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+
+
+.frame686 {
+  width: 270px;
+  height: 284px;
+  padding: 24px;
+  color: white;
+  font-family: sans-serif;
+  background: url('/src/assets/amazon.png') no-repeat center black;
+  border-radius: 8px;
+  margin-right: 30px;
+}
+
+.frame686 h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  margin-top: 150px;
+}
+
+.frame686 .btn2 {
+  display: inline-block;
+  color: #fff;
+  border-radius: 5px;
+  margin-top: 15px;
+}
+
+
+.frame687 {
+  width: 270px;
+  height: 284px;
+  padding: 24px;
+  color: white;
+  font-family: sans-serif;
+  background: url('/src/assets/parfume.png') no-repeat center black;
+  border-radius: 8px;
+  margin-left: 300px;
+  margin-top: -284px;
+}
+
+.frame687 h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  margin-top: 150px;
+}
+
+.frame687 .btn2 {
+  display: inline-block;
+  color: #fff;
+  border-radius: 5px;
+  margin-top: 15px;
+}
